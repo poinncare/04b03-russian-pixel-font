@@ -4,7 +4,7 @@
 
 **04b03 Cyrillic** — неофициальная кириллическая версия пиксельного шрифта 04b03. Один TTF-файл содержит английскую латиницу и полный русский алфавит, включая `Ё` и `ё`.
 
-![04b03 Cyrillic Russian and English pixel font preview](preview.png)
+![04b03 Cyrillic Russian and English pixel font preview](preview-v1.7.png)
 
 ## Download / Скачать
 
